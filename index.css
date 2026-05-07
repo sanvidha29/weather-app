@@ -1,0 +1,48 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #000; /* fallback if background fails */
+  color: white;
+
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ================= ROOT ================= */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ================= TEXT ================= */
+h1, h2, h3, h4 {
+  font-weight: 600;
+}
+
+p {
+  font-size: 14px;
+}
+
+/* ================= BUTTON RESET ================= */
+button {
+  font-family: inherit;
+}
+
+/* ================= INPUT RESET ================= */
+input {
+  font-family: inherit;
+}
+
+/* ================= MOBILE BASE ================= */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,233 @@
+/* ================= MAIN CONTAINER ================= */
+.app-container {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ================= TOP SECTION ================= */
+.top-section {
+  text-align: center;
+}
+
+/* ================= TITLE ================= */
+.title {
+  color: white;
+  font-size: 36px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* ================= SEARCH ================= */
+form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2575fc;
+}
+
+/* ================= WEATHER CARD ================= */
+.card {
+  margin: 30px auto;
+  padding: 25px;
+
+  width: 90%;
+  max-width: 350px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  color: white;
+  text-align: center;
+}
+
+.temp {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.condition {
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+/* ================= BOTTOM SECTION ================= */
+.bottom-section {
+  display: flex;
+  gap: 30px;
+}
+
+/* ================= FORECAST ================= */
+.forecast {
+  flex: 1;
+  color: white;
+  text-align: center;
+}
+
+.forecast h2 {
+  margin-bottom: 15px;
+}
+
+.forecast-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.f-title {
+  margin-bottom: 30px;
+}
+/* CAPSULE */
+.forecast-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+
+  width: 100px;
+  height: 180px;
+
+  border-radius: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 6px;
+
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+
+  transition: 0.3s;
+}
+
+.forecast-card:hover {
+  transform: translateY(-6px);
+}
+
+.forecast-card .date {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.forecast-card .temp {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ================= RECENT ================= */
+.recent {
+  flex: 1;
+  color: white;
+}
+
+/* GRID (auto responsive) */
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+/* CARD */
+.recent-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+  padding: 12px;
+
+  height: 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: 0.3s;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.recent-card:hover {
+  transform: scale(1.05);
+}
+
+.recent-card h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.mini-temp {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.r-search{
+  margin-bottom: 30px;
+}
+
+/* ================= LOADER ================= */
+.loader {
+  border: 4px solid rgba(255,255,255,0.3);
+  border-top: 4px solid white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================= 📱 MOBILE ================= */
+@media (max-width: 768px) {
+  .bottom-section {
+    flex-direction: column;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .forecast-card {
+    width: 50px;
+    height: 120px;
+  }
+}
